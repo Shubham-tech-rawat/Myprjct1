@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://code.jquery.com/jquery-migrate-3.4.1.js"></script>
+    <title>Hello, world!</title>
+  </head>
+  <style>
+    
+
+    .btn_{
+     height: 40px;
+     width: 120px;
+     background-color: #ffd814;
+     margin: 80px auto;
+     line-height: 40px;
+     
+    }
+
+    .form{
+       height: 380px;
+       width: 350px;
+       margin: 150px auto;
+       display: none;
+    }
+
+    .innr_form{
+        height: 360px;
+        width: 330px;
+    }
+
+    .info{
+        font-size: 13px;
+        font-weight: bold;
+    }
+
+    .info_box{
+        width: 300px;
+        height: 30px;
+    }
+
+    .btn{
+        height: 30px;
+        background-color: #ffd814;
+        width: 300px;
+        font-size: 13px;
+    }
+
+    .condition{
+        font-size: 12px;
+    }
+
+    .help{
+     font-size: 13px;
+     color: rgb(56, 124, 227);
+     font-weight: bold;
+    }
+
+  </style>
+  <body>
+
+    <div class="btn_ rounded-3  text-center ">Sign In</div>
+
+    <div class="container-fluid">
+        <div class="form container rounded-4 border-2 text-center border">
+            <div class="innr_form text-start  mt-2">
+            <h4 class="form_title mt-3 ms-2 ">Sign In</h4>
+            <div class="info_cont mt-3 ms-2 ">
+                <label class="info ">Email or Mobile phone number</label>
+                <input class="info_box mt-2 border-1 rounded-2 " type="text" placeholder="">
+            </div>
+            <div class="btn rounded-4 ms-2  mt-3">Sign</div><br>
+             <span class="condition ms-2 ">By continuing, you agree to Amazon's <a href="">Conditions of Use </a><span class="condition  ms-2">and</span> <a href=""> Privacy Notice.</a></span><br>
+             
+             <span class="help ms-2 ">Need help?</span><br>
+             <div class="sol ">
+             <span class="help ms-2 ">Forgot Password</span><br>
+             <span class="help ms-2 ">Other issues with Sign in</span>
+            </div><hr style="width: 250px; margin:20px 0px 0px 35px ;">
+
+
+            </div>
+        </div>
+    </div>
+  
+  </body>
+</html>
+
+<script>
+
+$(document).ready(function(){
+    $(".btn").click(function(){
+        $(".form").fadeOut(1000);
+    })
+})
+
+$(document).ready(function(){
+    $(".btn_").click(function(){
+        $(".btn_").fadeOut();
+    })
+})
+
+  
+
+$(document).ready(function(){
+    $(".btn_").click(function(){
+        $(".form").slideDown(1500);
+    })
+})
+
+//help
+$(document).ready(function(){
+  $(".help").click(function(){
+    $(".sol").toggle();
+  });
+});
+</script>

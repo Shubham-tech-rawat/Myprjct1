@@ -1,0 +1,133 @@
+body{
+        background-color: rgb(232,232,232,1);
+    }
+
+    .item{
+        width:90px;
+        background-size: cover;
+        height: 140px;
+        display: inline-block;
+    }
+
+    .item_box{
+        height: 450px;
+    }
+
+    .item_name{
+      font-size: 14px;
+    }
+
+    .slider
+     {
+       height: 280px;
+       width: 100%;
+       position: relative;
+       overflow-x: scroll;
+       overflow-y: hidden;
+     }
+
+     .slider::-webkit-scrollbar {
+  display: none;
+}
+
+.slider .slide {
+  display: flex;
+  position: absolute;
+  height: 280px;
+  left: 0;
+  transition: 0.3s left ease-in-out;
+  background-color: white;
+}
+
+.slider .item {
+
+  height: 170px;
+  width: 140px;
+  margin: 20px 0px 0px 10px;
+  aspect-ratio: 3/2;
+  object-fit: contain;
+  
+}
+
+.slider .item:last-child {
+  margin-right: 10px;
+}
+
+.ctrl-btn {
+  padding: 20px 20px;
+  min-width: 50px;
+  background: #fff;
+  border: none;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  outline: none;
+
+  position: absolute;
+  top: 50%;
+  margin-top: -27.5px;
+}
+
+.ctrl-btn.pro-prev {
+  left: 0;
+}
+
+.ctrl-btn.pro-next {
+  right: 0;
+}
+
+.checked{
+  color: rgb(230, 183, 32);
+}
+
+.off{
+  font-size: 20px;
+  line-height: 25px;
+}
+
+.price{
+  font-size:20px;
+  line-height: 25px;
+}
+
+.offer{
+  width: 200px;
+  text-align: start;
+  font-size:18px;
+  margin: 0px 0px 0px 5px;
+}
+
+#time{
+ font-size: 16px;
+ color: red;
+}
+
+#time2{
+ font-size: 16px;
+ color: red;
+}
+
+#time3{
+ font-size: 16px;
+ color: red;
+}
+
+#time4{
+ font-size: 16px;
+ color: red;
+}
+
+#time5{
+ font-size: 16px;
+ color: red;
+}
+
+.footer_list{
+  color:white;
+  font-size:14px;
+  list-style-type: none;
+}
+
+.footer_txt{
+ color: white;
+text-decoration: none;}
